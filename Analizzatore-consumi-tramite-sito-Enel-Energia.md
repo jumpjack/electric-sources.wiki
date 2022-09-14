@@ -44,5 +44,5 @@ Esplodendolo:
 
 ![image](https://user-images.githubusercontent.com/1620953/190142995-9ee0c159-796b-4185-8a6e-fbae96c97aa5.png)
 
-I valori veri e propri si trovano quindi al percorso **data.aggregationResult.aggregations[0].results[NUMERO GIORNO].binValules[NUMERO ORA].value** 👍 
-![image](https://user-images.githubusercontent.com/1620953/190143575-aac5ae30-687f-46b2-a03f-1119317876e4.png)
+I valori veri e propri si trovano quindi al percorso **data.aggregationResult.aggregations[0].results[NUMERO GIORNO].binValules[NUMERO ORA].value** . 
+
