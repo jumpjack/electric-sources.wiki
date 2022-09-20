@@ -39,6 +39,21 @@ Inserendoli in [questa pagina](https://jumpjack.github.io/electric-sources/enel-
 
 Modificando a mano il valore medio si può anche calcolare rapidamente come cambierebbero i consumi mensili ed annuali.
 
+# Dati solari medi
+
+L'Unione Europea mette a disposizione un tool ufficiale per calcolare i possibili rendimenti di un impianto solare, con o senza accumulo:
+
+Per quello ad accumulo selezionare "FV autonoma":
+
+![image](https://user-images.githubusercontent.com/1620953/191217769-885104a7-541b-485e-9e32-e45663f585f2.png)
+
+Cliccare poi sul pulsante "mostra risultati" e sulla tab "Stato batteria":
+![image](https://user-images.githubusercontent.com/1620953/191217887-df6644b0-76a8-4f6b-a92b-9696959d0e25.png)
+
+Il grafico a barre risultante indica con che probabilità si arriverà a quel livello percentuale di batteria a fine giornata. Nella figura qui riportata era stato impostato un livello minimo di batteria del 40%; la prima barra indica ad esempio un 38% di probabilità che, nel corso dell'anno, a fine giornata la batteria abbia una carica tra il 40 e il 46%.
+
+
+
 # Spiegazione tecnica
 
 Utilizzando il suddetto link si ottiene un lungo file in formato JSON, così strutturato:
